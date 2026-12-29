@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+build/
+.install-cache/
+.env*
+*.tsbuildinfo
