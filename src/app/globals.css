@@ -39,3 +39,25 @@ body{font-family:Inter,'DM Sans','Segoe UI',sans-serif;letter-spacing:.005em;bac
 @media(hover:none) and (pointer:coarse){input,textarea,select{font-size:16px!important}}
 .intro-world{background:#05080d}.intro-atmosphere{opacity:0;animation:atmosphere-bloom .95s .16s ease-out forwards,atmosphere-breathe 6s 1.12s ease-in-out infinite alternate}.intro-grid{opacity:0;animation:grid-reveal .85s .3s ease-out forwards}.intro-overlay.reduced .intro-atmosphere,.intro-overlay.reduced .intro-grid{animation:none;opacity:.35}
 @keyframes atmosphere-bloom{from{opacity:0;transform:scale(.72)}to{opacity:1;transform:scale(1.04)}}@keyframes grid-reveal{to{opacity:.09}}
+
+.yuna-intro{position:fixed;inset:0;z-index:80;overflow:hidden;background:radial-gradient(ellipse 70% 55% at 50% 46%,#161b24 0%,#0a0c11 48%,#030406 100%);color:#e8eef5;isolation:isolate}
+.yuna-dust,.yuna-scene,.yuna-vignette,.yuna-veil{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.yuna-dust{z-index:0}
+.yuna-scene{z-index:1;perspective:1300px;perspective-origin:50% 40%;transform-style:preserve-3d}
+.yuna-stage,.yuna-word,.yuna-letter{position:absolute;transform-style:preserve-3d}
+.yuna-stage{left:50%;top:50%;transform-origin:0 0}
+.yuna-word{left:0;top:0}
+.yuna-letter{width:200px;height:240px;left:-100px;top:-120px;will-change:transform}
+.yuna-letter svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;backface-visibility:visible}
+.yuna-glow{position:absolute;width:1100px;height:150px;left:-550px;top:125px;background:radial-gradient(ellipse,rgba(120,190,255,.17),rgba(130,110,230,.06) 40%,transparent 70%)}
+.yuna-vignette{z-index:2;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.72) 100%)}
+.yuna-veil{z-index:3;background:#030406;opacity:1;transition:opacity .1s linear}
+.yuna-skip{position:absolute;z-index:4;top:24px;right:28px;border:1px solid #9fc9e52c;border-radius:30px;background:#101923cc;color:#bdcedb;padding:12px 16px;font:600 10px/1.2 'DM Sans',sans-serif;letter-spacing:.14em;cursor:pointer;backdrop-filter:blur(10px)}
+.yuna-skip span{margin-left:8px;color:#bde5ff}
+.yuna-skip:hover{background:#213445;border-color:#8ecfff70}
+.yuna-intro.is-leaving{animation:intro-depart .54s ease-in forwards;pointer-events:none}
+@media(max-width:760px){.yuna-skip{top:calc(15px + env(safe-area-inset-top));right:15px;min-height:42px;padding:12px 17px}.yuna-scene{perspective:1000px}}
+@media(prefers-reduced-motion:reduce){.yuna-intro{animation:none}.yuna-veil{transition:none}}
+.hero:after{display:none}
+.dashboard-yuna-signature{width:min(100%,360px);min-height:110px;margin:3px auto -5px;opacity:.92}
+@media(max-width:760px){.dashboard-yuna-signature{width:min(100%,310px);min-height:92px;margin:0 auto -4px}}
