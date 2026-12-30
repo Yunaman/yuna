@@ -34,5 +34,8 @@ body{font-family:Inter,'DM Sans','Segoe UI',sans-serif;letter-spacing:.005em;bac
 @media(prefers-reduced-motion:reduce){.intro-overlay.reduced{animation:intro-arrive .18s ease-out both!important}}
 .hero:after{content:'YUNA';right:7%;top:50%;font:800 clamp(116px,16vw,190px)/.8 'Arial Narrow','Segoe UI',sans-serif;font-style:normal;letter-spacing:-.13em;transform:translateY(-50%) rotate(-8deg);color:#bfe7ff09}.intro-wordmark{animation:logo-arrive 1.05s .8s cubic-bezier(.15,.75,.2,1) forwards,mark-tilt 6.5s 1.9s ease-in-out infinite alternate}.wordmark-face{background-image:linear-gradient(110deg,#f8fcff 0%,#b6d9ef 37%,#fff 50%,#8db5d2 64%,#e5f4ff 100%)}@keyframes mark-tilt{from{rotate:-1.2deg}to{rotate:1.2deg}}
 @media(max-width:760px){.hero:after{right:1%;top:69px;font-size:clamp(76px,19vw,112px);transform:rotate(-9deg);opacity:.7}.hero-emblem{display:none}.intro-wordmark{top:35%}.intro-copy{top:52%}.intro-title-line{font-size:clamp(14px,4vw,19px)}.intro-brandline{gap:9px}.intro-skip{bottom:calc(54px + env(safe-area-inset-bottom))}}
+
+@media(max-width:760px){html,body{overflow-x:clip} .main,.content{min-width:0} .field{max-width:100%}}
+@media(hover:none) and (pointer:coarse){input,textarea,select{font-size:16px!important}}
 .intro-world{background:#05080d}.intro-atmosphere{opacity:0;animation:atmosphere-bloom .95s .16s ease-out forwards,atmosphere-breathe 6s 1.12s ease-in-out infinite alternate}.intro-grid{opacity:0;animation:grid-reveal .85s .3s ease-out forwards}.intro-overlay.reduced .intro-atmosphere,.intro-overlay.reduced .intro-grid{animation:none;opacity:.35}
 @keyframes atmosphere-bloom{from{opacity:0;transform:scale(.72)}to{opacity:1;transform:scale(1.04)}}@keyframes grid-reveal{to{opacity:.09}}
